@@ -1,0 +1,146 @@
+/* Reset básico e estilos do corpo */
+* {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #0a0a1f;
+    background-repeat: no-repeat;
+    display: flex; /* Centraliza o conteúdo vertical e horizontalmente */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* Centraliza o conteúdo na vertical */
+    font-family: system-ui, sans-serif;
+    color: #e5e7eb; /* Cor do texto geral */
+}
+
+/* Container do formulário */
+.upload-section {
+    display: flex;
+    flex-wrap: wrap; /* Permite quebrar a linha em telas menores */
+    width: 40vw;
+    background-color: rgba(24, 24, 40, 0.97); /* Cor de fundo da referência */
+    border-radius: 16px; /* Arredondamento da referência */
+    padding: 32px 18px 28px 18px; /* Espaçamento interno da referência */
+    box-shadow: 0 8px 32px rgba(0,0,0,0.16); /* Sombra da referência */
+    border: 1px solid #272743; /* Borda da referência */
+    gap: 2.5rem; /* Espaçamento entre os elementos da referência */
+    justify-content: center;
+}
+
+/* Layout do formulário */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10rem;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Estilo para a área de upload de arquivo */
+label.upload {
+    width: 12rem;
+    height: 12rem;
+    background-color: rgba(107, 114, 128, 0.6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 1rem;
+    flex-shrink: 0;
+    transition: border-color 0.18s;
+}
+
+label.upload img {
+    width: 11rem; /* Tamanho do ícone da referência */
+    height: 11rem; /* Tamanho do ícone da referência */
+    opacity: 0.8;
+    border-radius: 0.8rem;
+}
+
+
+input[type="file"] {
+    display: none;
+}
+
+/* Estilos para os inputs de texto e textarea */
+.inputs-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 19rem;
+    min-width: 16rem;
+    max-width: 21rem;
+}
+
+input[type="text"],
+textarea {
+    background-color: rgba(107, 114, 128, 0.6);
+    color: #e5e7eb;
+    border: none;
+    border-radius: 0.375rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    transition: background .18s;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #bdbdbd;
+    opacity: 0.98;
+}
+
+textarea {
+    resize: none;
+    height: 5.5rem;
+}
+
+/* Container para o botão de envio */
+.btn-submit-container {
+    display: flex;
+    justify-content: center; /* Alterado para centralizar o botão */
+    margin-left: 5rem;
+    margin-top: 0.5rem; /* Espaço acima do botão */
+    width: 100%; /* Garante que o contêiner ocupa a largura total para centralização */
+}
+
+/* Estilo para o botão de envio */
+button {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    border-radius: 0.375rem;
+    padding: 0.28rem 1.15rem;
+    font-size: 1.09rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    box-shadow: 0 2px 10px #0002;
+    transition: background 0.15s, color 0.15s, transform 0.15s;
+}
+
+/* Mídia Query para telas menores (mantida e ajustada da referência) */
+@media (max-width: 480px) {
+    form {
+        flex-direction: column;
+        align-items: center;
+    }
+    .inputs-container {
+        width: 100%;
+        max-width: 18rem;
+    }
+    label.upload {
+        width: 11.5rem;
+        height: 11.5rem;
+        margin-bottom: 1rem;
+    }
+    /* Removido `align-self: center` do botão aqui, pois o contêiner já o centraliza */
+}

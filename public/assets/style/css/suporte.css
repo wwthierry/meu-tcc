@@ -1,0 +1,80 @@
+body {
+  background-color: white;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  height: 85vh;
+}
+
+main h2{
+  margin-bottom: -3rem;
+  margin-left: 12rem;
+  font-family: "Open Sans", sans-serif;
+  font-size: 2rem;
+  color: #700505;
+}
+
+#maincontent{
+  background-image: url("../../img/Maskgroup4.png");
+  background-repeat: no-repeat;
+  height: 20vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#maincontent h1{
+  color: white;
+  font-family: "Open Sans", sans-serif;
+  font-size: 3rem;
+  
+}
+#contain{
+  height: 70vh;
+  position: bottom;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  justify-content: space-around;
+  padding: 5rem;
+}
+.help-op{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+  background-color: rgb(255, 255, 255);
+  width: 40vh;
+  height: 30vh;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.26) 0px 2px 8px;
+}
+
+.help-op p{
+  margin-top: -1rem;
+  font-family: "Open Sans", sans-serif;
+  font-size: 1rem;
+  color: #700505;
+}
+
+.fa-solid{
+  font-size: 5rem;
+  color: #700505;
+  margin-bottom: -1rem;
+  margin-left: 9rem;
+}
+
+.help-op h3{
+  font-family: "Open Sans", sans-serif;
+  font-size: 2rem;
+  color: #700505;
+}
+
+.help-op:hover {
+  cursor: pointer;
+  transform: scale(1.02);
+  transition: all 0.3s ease-in-out;
+}
